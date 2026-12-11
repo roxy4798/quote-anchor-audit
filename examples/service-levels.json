@@ -1,0 +1,15 @@
+{
+  "before": "Gold: 24 hours.\nSilver: 48 hours.",
+  "after": "Gold: 24 hours.\nSilver: 24 hours.",
+  "anchors": [
+    {
+      "id": "gold-sla",
+      "quote": "24 hours",
+      "prefix": "Gold: "
+    },
+    {
+      "id": "unspecified-tier",
+      "quote": "24 hours"
+    }
+  ]
+}

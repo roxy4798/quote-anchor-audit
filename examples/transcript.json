@@ -1,0 +1,19 @@
+{
+  "before": "Léa: open review\nMina: open review\nTom: Friday.",
+  "after": "Léa: closed review\nMina: open review\nTom: next Friday.",
+  "anchors": [
+    {
+      "id": "speaker",
+      "quote": "open review",
+      "prefix": "Léa: "
+    },
+    {
+      "id": "unassigned",
+      "quote": "open review"
+    },
+    {
+      "id": "deadline",
+      "quote": "Friday."
+    }
+  ]
+}

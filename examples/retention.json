@@ -1,0 +1,14 @@
+{
+  "before": "Retention: 30 days.\nAppeals: 14 days.",
+  "after": "Policy v2\nRetention: 30 days.\nAppeals: 10 days.",
+  "anchors": [
+    {
+      "id": "retention",
+      "quote": "30 days"
+    },
+    {
+      "id": "appeals",
+      "quote": "14 days"
+    }
+  ]
+}
